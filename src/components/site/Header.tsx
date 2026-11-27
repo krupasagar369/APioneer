@@ -61,7 +61,7 @@ const insightLinks = [
 const allNavLinks = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
-  { to: "/group-of-apioneer", label: "Group of aPIONEER" },
+  { to: "/group-of-apioneer", label: "Group of APIONEER" },
   { to: "/learning-partners", label: "Learning Partners" },
   { to: "/courses", label: "Courses" },
   { to: "/categories", label: "Categories" },
@@ -174,9 +174,9 @@ export function Header() {
               <Phone className="h-3.5 w-3.5" aria-hidden />
                  +91 80 29558700     
             </a>
-            <a href="mailto:learn@apioneer.com" className="inline-flex items-center gap-1.5 transition-colors hover:text-gold">
+            <a href="mailto:info@apioneerbusiness.com" className="inline-flex items-center gap-1.5 transition-colors hover:text-gold">
               <Mail className="h-3.5 w-3.5" aria-hidden />
-              learn@apioneer.com
+              info@apioneerbusiness.com
             </a>
           </div>
         </div>
@@ -219,7 +219,7 @@ export function Header() {
             </button>
             <div className="hidden md:block">
               <ActionButton to="/group-of-apioneer" variant="navy">
-                Group of aPIONEER
+                Group of APIONEER
               </ActionButton>
             </div>
             <button
@@ -457,7 +457,7 @@ export function Header() {
             </nav>
             <div className="border-t border-border p-5">
               <ActionButton to="/group-of-apioneer" variant="gold" size="lg" className="w-full">
-                Group of aPIONEER
+                Group of APIONEER
               </ActionButton>
             </div>
           </div>

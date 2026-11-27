@@ -400,7 +400,7 @@ export default function IntegratedBusinessSolutionsPage() {
         title="Let's engineer growth together"
         description="Whether you need to develop your workforce, strengthen your HR capabilities, solve an engineering challenge, manufacture precision components or create meaningful corporate experiences, aPIONEER brings the capabilities together under one global organization."
         primary={{ label: "Talk to aPIONEER", to: "/contact" }}
-        secondary={{ label: "Back to Group of aPIONEER", to: "/group-of-apioneer" }}
+        secondary={{ label: "Back to Group of APIONEER", to: "/group-of-apioneer" }}
       />
     </>
   );

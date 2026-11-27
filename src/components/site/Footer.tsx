@@ -116,8 +116,8 @@ export function Footer() {
             </li>
             <li className="flex items-center gap-3">
               <Mail className="h-4 w-4 shrink-0 text-gold" aria-hidden />
-              <a href="mailto:learn@apioneer.com" className="transition-colors hover:text-gold">
-                learn@apioneer.com
+              <a href="mailto:info@apioneerbusiness.com" className="transition-colors hover:text-gold">
+                info@apioneerbusiness.com
               </a>
             </li>
           </ul>
