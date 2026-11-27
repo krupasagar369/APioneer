@@ -30,5 +30,5 @@
     ".next/dev/types/**/*.ts",
     "**/*.mts"
   ],
-  "exclude": ["node_modules", "airo-secrets"]
+  "exclude": ["node_modules", "airo-secrets", "dev-tools"]
 }
