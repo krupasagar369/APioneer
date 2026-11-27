@@ -40,8 +40,19 @@
   ],
   "exclude": [
     "node_modules",
+    ".next/dev",
     "airo-secrets",
     "dev-tools",
-    "source-mapper"
+    "source-mapper",
+    "src/App.tsx",
+    "src/main.tsx",
+    "src/entry-server.tsx",
+    "src/router-hooks.ts",
+    "src/router.ts",
+    "src/routes.tsx",
+    "src/vite-env.d.ts",
+    "vite.config.ts",
+    "vitest.config.ts",
+    "format-overrides-plugin.ts"
   ]
 }
