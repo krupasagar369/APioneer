@@ -30,8 +30,8 @@
   },
   "include": [
     "next-env.d.ts",
-    "*.ts",
-    "*.mts",
+    "next.config.ts",
+    "prisma.config.ts",
     "src/**/*.ts",
     "src/**/*.tsx",
     "prisma/**/*.ts",
@@ -51,6 +51,7 @@
     "src/router.ts",
     "src/routes.tsx",
     "src/vite-env.d.ts",
+    "src/lib/format-overrides-store.ts",
     "vite.config.ts",
     "vitest.config.ts",
     "format-overrides-plugin.ts"
